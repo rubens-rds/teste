@@ -1,0 +1,61 @@
+    */*{
+        margin: 0;
+        padding: 0;
+    }*/
+    body{
+
+        background-color: black;
+
+    
+
+    h2{
+        font-size: 50px;
+        color: rgb(179, 206, 40);
+        text-align: center;
+    }
+
+    p{
+        color: rgb(251, 252, 248);
+    line-height: 50px;
+    text-align: center;
+    }
+
+    }
+
+    .cor-branca{
+        color: rgb(146, 9, 18);
+    }
+
+    a{
+
+        background-color: blueviolet;
+        width: 150px;
+        height: 150px;
+        display: block;
+        text-align: center;
+        line-height: 150px;
+        border-radius: 30px;
+        margin: auto;
+        
+    }
+    a:hover{
+        background-color: brown;
+    }
+
+    h1{
+        text-align: center;
+    }
+img{
+    display: block;
+    width: 158px;
+    height: 148px;
+    margin: auto;
+}
+
+@media(max-width:750px){
+    body{
+        background-color: red;
+
+    }
+
+}
